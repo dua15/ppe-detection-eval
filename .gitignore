@@ -1,0 +1,23 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Heavy datasets, weights, runs, and media
+datasets/
+runs/
+weights/
+videos/
+*.pt
+*.pth
+*.onnx
+*.zip
+*.mp4
+*.avi
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+.vscode/

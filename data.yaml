@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['-', 'PPE detection - v1 2023-10-14 1-40pm', 'Roboflow is an end-to-end computer vision platform that helps you', 'This dataset was exported via roboflow.com on October 14- 2023 at 8-15 AM GMT']
+
+roboflow:
+  workspace: ppe-detection-drr03
+  project: ppe-detection-kfpqi
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/ppe-detection-drr03/ppe-detection-kfpqi/dataset/1
